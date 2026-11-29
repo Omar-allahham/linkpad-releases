@@ -1,9 +1,9 @@
 {
-  "version_code": 28,
-  "version_name": "1.6.4",
+  "version_code": 29,
+  "version_name": "1.6.5",
   "apk_filename": "Linkpad-release.apk",
-  "apk_url": "https://github.com/Omar-allahham/linkpad-releases/releases/download/v1.6.4/Linkpad-release.apk",
-  "file_size": 5586890,
+  "apk_url": "https://github.com/Omar-allahham/linkpad-releases/releases/download/v1.6.5/Linkpad-release.apk",
+  "file_size": 5586957,
   "min_sdk": 24,
-  "release_notes": "Fix multi-interface Wake-on-LAN & MAC caching, and add installable offline-capable PWA with Roku TV direct control & WoL relay."
+  "release_notes": "Maintenance update with stability and performance improvements."
 }
