@@ -10,8 +10,8 @@ Convert your Android smartphone or modern mobile browser into an ultra-low-laten
 
 | Package | Platform | Latest Release | Download Link |
 |---|---|---|---|
-| **Android APK** | Android 7.0+ (API 24+) | **v1.6.5 (Build 29)** (Build 13) | [Download Linkpad-release.apk](https://github.com/Omar-allahham/linkpad-releases/releases/latest/download/Linkpad-release.apk) |
-| **Windows Installer** | Windows 10 & 11 (64-bit) | **v1.6.5 (Build 29)** | [Download RemoteTouchpad-Setup.exe](https://github.com/Omar-allahham/linkpad-releases/releases/latest/download/RemoteTouchpad-Setup.exe) |
+| **Android APK** | Android 7.0+ (API 24+) | **v1.6.7 (Build 31)** (Build 13) | [Download Linkpad-release.apk](https://github.com/Omar-allahham/linkpad-releases/releases/latest/download/Linkpad-release.apk) |
+| **Windows Installer** | Windows 10 & 11 (64-bit) | **v1.6.7 (Build 31)** | [Download RemoteTouchpad-Setup.exe](https://github.com/Omar-allahham/linkpad-releases/releases/latest/download/RemoteTouchpad-Setup.exe) |
 
 ---
 
